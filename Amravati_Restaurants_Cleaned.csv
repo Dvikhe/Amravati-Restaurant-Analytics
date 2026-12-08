@@ -1,0 +1,21 @@
+Restaurant_ID,Restaurant_Name,Location,Rating_Zomato_Snapshot,Votes,Cuisine,Cost_Per_Person_INR_Zomato_Snapshot,Online_Order,Table_Booking,Source_URL,Date_Collected,Verification_Notes
+AMR001,Aumika Pure Veg,,4.2,,North Indian; Healthy Food,100,,,https://www.zomato.com/amravati/restaurants,,Verify current listing; Zomato search snapshot showed ₹100 for one.
+AMR002,Jazeerah Restaurant,,4.1,,Biryani; Mughlai,250,,,https://www.zomato.com/amravati/restaurants,,Verify current listing; Zomato search snapshot showed ₹250 for one.
+AMR003,Hotel Al Habibi,,4.3,,Biryani; North Indian; Mughlai,200,,,https://www.zomato.com/amravati/restaurants,,Verify current listing; Zomato search snapshot showed ₹200 for one.
+AMR004,South Kitchen Express,,4.3,,South Indian; Sandwich; Beverages; Desserts,200,,,https://www.zomato.com/amravati/restaurants,,Verify current listing; Zomato search snapshot showed ₹200 for one.
+AMR005,Raghuvir,,4.3,,Street Food,200,,,https://www.zomato.com/amravati/restaurants,,Verify current listing; Zomato search snapshot showed ₹200 for one.
+AMR006,Athena Lounge & Bar,,4.1,,North Indian; Chinese; Pasta; Bar Food,400,,,https://www.zomato.com/amravati/restaurants,,Verify current listing; Zomato search snapshot showed ₹400 for one.
+AMR007,New Eagle Restaurant,,4.2,,North Indian; Maharashtrian; South Indian; Chinese,200,,,https://www.zomato.com/amravati/restaurants,,Verify current listing; Zomato search snapshot showed ₹200 for one.
+AMR008,Tree Beard's Bistro,,4.0,,North Indian; Chinese; Mughlai; Biryani; Pizza,250,,,https://www.zomato.com/amravati/restaurants,,Verify current listing; Zomato search snapshot showed ₹250 for one.
+AMR009,Browletto,,4.1,,Desserts; Waffle; Ice Cream; Shake; Coffee; Beverages,200,,,https://www.zomato.com/amravati/restaurants,,Verify current listing; Zomato search snapshot showed ₹200 for one.
+AMR010,Domino's Pizza,,4.5,,Pizza; Italian; Pasta; Fast Food; Desserts,200,,,https://www.zomato.com/amravati/restaurants,,Verify current listing; Zomato search snapshot showed ₹200 for one.
+AMR011,Havmor Ice Cream,,4.3,,Ice Cream; Desserts,200,,,https://www.zomato.com/amravati/restaurants,,Verify current listing; Zomato search snapshot showed ₹200 for one.
+AMR012,Fast & Food Cafe,,4.0,,Pizza; Shake; Fast Food,100,,,https://www.zomato.com/amravati/restaurants,,Verify current listing; Zomato search snapshot showed ₹100 for one.
+AMR013,Raai Jeera Veg & Desi Restaurant,,4.0,,North Indian; Chinese; Beverages,200,,,https://www.zomato.com/amravati/restaurants,,Verify current listing; Zomato search snapshot showed ₹200 for one.
+AMR014,Desserts & More,,4.4,,Bakery; Desserts; Pizza; Fast Food; Beverages,100,,,https://www.zomato.com/amravati/restaurants,,Verify current listing; Zomato search snapshot showed ₹100 for one.
+AMR015,Friends Adda,,3.5,,Pizza; Burger; Sandwich; Beverages; Fast Food,150,,,https://www.zomato.com/amravati/restaurants,,Verify current listing; Zomato search snapshot showed ₹150 for one.
+AMR016,Shiv Chatrapati Restaurant,,3.6,,Maharashtrian; North Indian,150,,,https://www.zomato.com/amravati/restaurants,,Verify current listing; Zomato search snapshot showed ₹150 for one.
+AMR017,Khamaz Biryani,,3.8,,Biryani; North Indian; Chinese,150,,,https://www.zomato.com/amravati/restaurants,,Verify current listing; Zomato search snapshot showed ₹150 for one.
+AMR018,Santlal Kulfi Centre,,4.0,,Kulfi; Desserts; Ice Cream,40,,,https://www.zomato.com/amravati/restaurants,,Verify current listing; Zomato search snapshot showed ₹40 for one.
+AMR019,NR Foodie Kitchen,,4.3,,Fast Food; Pizza; Desserts; Ice Cream; Shake; Street Food; Bakery; Biryani,100,,,https://www.zomato.com/amravati/restaurants,,Verify current listing; Zomato search snapshot showed ₹100 for one.
+AMR020,Frullato,,4.3,,Beverages; Shake; Desserts,100,,,https://www.zomato.com/amravati/restaurants,,Verify current listing; Zomato search snapshot showed ₹100 for one.
